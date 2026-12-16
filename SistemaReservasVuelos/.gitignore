@@ -1,0 +1,8 @@
+out/
+bin/
+data/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
